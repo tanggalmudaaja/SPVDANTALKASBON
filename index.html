@@ -723,7 +723,7 @@
             }
 
             try {
-                updateSplashProgress(25, "Menghubungkan ke Google Sheet...");
+                updateSplashProgress(25, "Menghubungkan ke Database ...");
                 const controller = new AbortController();
                 const timeoutId = setTimeout(() => controller.abort(), 4000);
                 const response = await fetch(`${WEB_APP_URL}?action=getData`, { signal: controller.signal });
